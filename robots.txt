@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO: replace example.com with the live domain
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://evensitesarchitects-r85d.vercel.app/sitemap.xml

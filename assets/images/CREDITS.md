@@ -1,43 +1,36 @@
-# Image credits
+# Image credits and licensing
 
-All photographs are served from the Unsplash CDN under the [Unsplash License](https://unsplash.com/license). They are design references, not completed projects by Even Sights Architects. Replace them with the studio's own project photography before launch.
+All photographs are from [Unsplash](https://unsplash.com) and are used under the [Unsplash License](https://unsplash.com/license), which allows free commercial use without attribution (credit is given here anyway). Files were downloaded, resized and converted to WebP for this site.
 
-- `photo-1503387762-592deb58ef4e`: https://images.unsplash.com/photo-1503387762-592deb58ef4e
-- `photo-1503387837-b154d5074bd2`: https://images.unsplash.com/photo-1503387837-b154d5074bd2
-- `photo-1524813686514-a57563d77965`: https://images.unsplash.com/photo-1524813686514-a57563d77965
-- `photo-1564013799919-ab600027ffc6`: https://images.unsplash.com/photo-1564013799919-ab600027ffc6
-- `photo-1564078516393-cf04bd966897`: https://images.unsplash.com/photo-1564078516393-cf04bd966897
-- `photo-1578683010236-d716f9a3f461`: https://images.unsplash.com/photo-1578683010236-d716f9a3f461
-- `photo-1580587771525-78b9dba3b914`: https://images.unsplash.com/photo-1580587771525-78b9dba3b914
-- `photo-1582268611958-7fde63acd811`: https://images.unsplash.com/photo-1582268611958-7fde63acd811
-- `photo-1582268611958-ebfd161ef9cf`: https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf
-- `photo-1591474200742-8e512e6f98f8`: https://images.unsplash.com/photo-1591474200742-8e512e6f98f8
-- `photo-1600047509358-9dc75507daeb`: https://images.unsplash.com/photo-1600047509358-9dc75507daeb
-- `photo-1600047509782-20d39509f26d`: https://images.unsplash.com/photo-1600047509782-20d39509f26d
-- `photo-1600566752229-250ed79470f8`: https://images.unsplash.com/photo-1600566752229-250ed79470f8
-- `photo-1600566753086-00f18fb6b3ea`: https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea
-- `photo-1600566753376-12c8ab7fb75b`: https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b
-- `photo-1600573472550-8090b5e0745e`: https://images.unsplash.com/photo-1600573472550-8090b5e0745e
-- `photo-1600573472592-401b489a3cdc`: https://images.unsplash.com/photo-1600573472592-401b489a3cdc
-- `photo-1600585152220-90363fe7e115`: https://images.unsplash.com/photo-1600585152220-90363fe7e115
-- `photo-1600585152915-d208bec867a1`: https://images.unsplash.com/photo-1600585152915-d208bec867a1
-- `photo-1600585153490-76fb20a32601`: https://images.unsplash.com/photo-1600585153490-76fb20a32601
-- `photo-1600585154084-4e5fe7c39198`: https://images.unsplash.com/photo-1600585154084-4e5fe7c39198
-- `photo-1600585154526-990dced4db0d`: https://images.unsplash.com/photo-1600585154526-990dced4db0d
-- `photo-1600596542815-ffad4c1539a9`: https://images.unsplash.com/photo-1600596542815-ffad4c1539a9
-- `photo-1600607687644-c7171b42498f`: https://images.unsplash.com/photo-1600607687644-c7171b42498f
-- `photo-1600607688066-890987f18a86`: https://images.unsplash.com/photo-1600607688066-890987f18a86
-- `photo-1600607688960-e095ff83135c`: https://images.unsplash.com/photo-1600607688960-e095ff83135c
-- `photo-1600607688969-a5bfcd646154`: https://images.unsplash.com/photo-1600607688969-a5bfcd646154
-- `photo-1602872030219-ad2b9a54315c`: https://images.unsplash.com/photo-1602872030219-ad2b9a54315c
-- `photo-1604014237800-1c9102c219da`: https://images.unsplash.com/photo-1604014237800-1c9102c219da
-- `photo-1604014238170-4def1e4e6fcf`: https://images.unsplash.com/photo-1604014238170-4def1e4e6fcf
-- `photo-1604014238312-ccb88904fa7c`: https://images.unsplash.com/photo-1604014238312-ccb88904fa7c
-- `photo-1604709177225-055f99402ea3`: https://images.unsplash.com/photo-1604709177225-055f99402ea3
-- `photo-1609766857041-ed402ea8069a`: https://images.unsplash.com/photo-1609766857041-ed402ea8069a
-- `photo-1610641818989-c2051b5e2cfd`: https://images.unsplash.com/photo-1610641818989-c2051b5e2cfd
-- `photo-1611892440504-42a792e24d32`: https://images.unsplash.com/photo-1611892440504-42a792e24d32
-- `photo-1613545325278-f24b0cae1224`: https://images.unsplash.com/photo-1613545325278-f24b0cae1224
-- `photo-1613553507747-5f8d62ad5904`: https://images.unsplash.com/photo-1613553507747-5f8d62ad5904
-- `photo-1621293954908-907159247fc8`: https://images.unsplash.com/photo-1621293954908-907159247fc8
-- `photo-1628744448840-55bdb2497bd4`: https://images.unsplash.com/photo-1628744448840-55bdb2497bd4
+They are design references only and do not show completed projects by Even Sights Architects. Replace them with the studio's own project photography when it is available.
+
+| File | Photographer | Source |
+|---|---|---|
+| `hero-*.webp` | Zoshua Colah | https://images.unsplash.com/photo-1710046385385-a37df445b619 |
+| `intro-*.webp` | Shruti Singh | https://images.unsplash.com/photo-1641803187045-2885879ec5a1 |
+| `svc-architecture-*.webp` | Isha Ralhan | https://images.unsplash.com/photo-1691727032638-db9d089153ab |
+| `svc-interior-*.webp` | Mustafa Fatemi | https://images.unsplash.com/photo-1742319096901-b8dc2e2734cc |
+| `svc-exterior-*.webp` | Anoop Surendran | https://images.unsplash.com/photo-1654659484736-dd77e2102353 |
+| `svc-planning-*.webp` | Rushikesh Patil | https://images.unsplash.com/photo-1710262590721-1164c011b97d |
+| `g-stone-house-*.webp` | Tony Sebastian | https://images.unsplash.com/photo-1590305427954-bfad6e2cba31 |
+| `g-jaali-window-*.webp` | tonny huang | https://images.unsplash.com/photo-1793558247008-748c72022609 |
+| `g-garden-entrance-*.webp` | Pensare Marketing | https://images.unsplash.com/photo-1756272219589-20843abee772 |
+| `g-living-blue-*.webp` | Pyx Photography | https://images.unsplash.com/photo-1682662046457-74fd5b199b92 |
+| `g-living-lounge-*.webp` | Pyx Photography | https://images.unsplash.com/photo-1682662046486-23b39bda0799 |
+| `g-bedroom-ochre-*.webp` | Anisha Deb | https://images.unsplash.com/photo-1771327811766-5f4149190b3d |
+| `g-bedroom-wood-*.webp` | Dineshkumar M | https://images.unsplash.com/photo-1667375185194-57deec7e7a00 |
+| `g-kitchen-marble-*.webp` | Pyx Photography | https://images.unsplash.com/photo-1682662044733-9120471befc7 |
+| `g-kitchen-l-*.webp` | Pyx Photography | https://images.unsplash.com/photo-1682662045846-77f6e1ce55b4 |
+| `g-foyer-*.webp` | Mustafa Fatemi | https://images.unsplash.com/photo-1742319096916-6c5c2c577b17 |
+| `g-vanity-*.webp` | Piyush Makwana | https://images.unsplash.com/photo-1580900512895-21d212a0ac13 |
+| `g-console-*.webp` | Shiv Eshwath Aadhi | https://images.unsplash.com/photo-1787784492234-9063b22e2312 |
+| `ix-living-*.webp` | Pyx Photography | https://images.unsplash.com/photo-1682662046610-fbdb3db4bd74 |
+| `ix-kitchen-*.webp` | Pyx Photography | https://images.unsplash.com/photo-1682662045815-9016c6225dd3 |
+| `ix-bedroom-*.webp` | Anisha Deb | https://images.unsplash.com/photo-1771328756051-dff10c3feaab |
+| `ix-dining-*.webp` | Anisha Deb | https://images.unsplash.com/photo-1771328842284-e48b807ef747 |
+| `ix-bath-*.webp` | Hari's Court Hotel | https://images.unsplash.com/photo-1789121274502-84fe89234993 |
+| `ix-stair-*.webp` | Grace Estrada | https://images.unsplash.com/photo-1785900217052-a034bb5b4939 |
+| `ix-doorway-*.webp` | Tony Sebastian | https://images.unsplash.com/photo-1721572321875-2610e9e83d55 |
+| `approach-*.webp` | Soham Banerjee | https://images.unsplash.com/photo-1780254135743-f26279dd59ad |
+| `trust-*.webp` | Sirav Talwar | https://images.unsplash.com/photo-1663531093716-9d70285aa351 |
+| `og-image.jpg` | Zoshua Colah (crop of the hero image) | https://images.unsplash.com/photo-1710046385385-a37df445b619 |
