@@ -12,9 +12,12 @@ python3 -m http.server 8080
 - `index.html`: page markup, SEO meta and LocalBusiness structured data
 - `css/style.css`: design system (brand colours as CSS variables) and all layouts
 - `js/script.js`: navigation, reveals, services stage, portfolio filters, lightbox, interiors rail, process timeline and enquiry form
-- `assets/images/`: responsive WebP photography (see `assets/images/CREDITS.md`)
-- `assets/fonts/`: self-hosted Cormorant Garamond and Manrope
+- Images are served from the Unsplash CDN (`images.unsplash.com`, auto-format WebP/AVIF/JPEG) so they load wherever the page is opened; local copies and credits are in `assets/images/` (see `CREDITS.md`)
+- Fonts: Jost (headings, navigation) and Mulish (body), loaded from Google Fonts
 - `robots.txt`, `sitemap.xml`
+
+## Publish with GitHub Pages
+Repo **Settings → Pages → Deploy from a branch → `main` / `(root)`**. The site is then served at `https://142003rupeshkaushik-glitch.github.io/evensitesarchitects/`.
 
 ## Before launch
 1. **Form backend:** set `FORM_ENDPOINT` at the top of `js/script.js` (e.g. a Formspree URL). Until then, enquiries are handed to WhatsApp with all details pre-filled.

@@ -22,10 +22,12 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/CormorantGaramond-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/Manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/images/hero-villa-1600.webp"
-        imagesrcset="assets/images/hero-villa-800.webp 800w, assets/images/hero-villa-1600.webp 1600w, assets/images/hero-villa-2400.webp 2400w" imagesizes="100vw">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Mulish:wght@300;400;500;600&display=swap">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=max&w=1600&q=75"
+        imagesrcset="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=max&w=1600&q=75 1600w, https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=max&w=2400&q=75 2400w" imagesizes="100vw">
   <link rel="stylesheet" href="css/style.css">
 
   <script>document.documentElement.classList.add('js');</script>
@@ -107,11 +109,26 @@
 
     <!-- ============ A. HERO ============ -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero__media">
-        <img src="assets/images/hero-villa-1600.webp"
-             srcset="assets/images/hero-villa-800.webp 800w, assets/images/hero-villa-1600.webp 1600w, assets/images/hero-villa-2400.webp 2400w"
+      <div class="hero__media" data-hero>
+        <img class="hero__slide is-active" data-hero-slide src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=max&w=1600&q=75"
+             srcset="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=max&w=1600&q=75 1600w, https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=max&w=2400&q=75 2400w"
              sizes="100vw" width="1600" height="1067" fetchpriority="high" decoding="async"
              alt="Contemporary two-storey residence with white planes, a warm timber soffit and a reflecting pool in daylight">
+        <img class="hero__slide" data-hero-slide src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=max&w=1600&q=75"
+             data-srcset="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=max&w=1600&q=75 1600w, https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=max&w=2400&q=72 2400w"
+             sizes="100vw" width="1600" height="1067" decoding="async" alt="White contemporary villa with stone detailing, deep overhangs and a garden pool">
+        <img class="hero__slide" data-hero-slide src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=max&w=1600&q=75"
+             data-srcset="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=max&w=1600&q=75 1600w, https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=max&w=2400&q=72 2400w"
+             sizes="100vw" width="1600" height="1067" decoding="async" alt="Modern home with a timber-clad volume and glazed upper storey behind a landscaped forecourt">
+        <img class="hero__slide" data-hero-slide src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&w=1600&q=75"
+             data-srcset="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&w=1600&q=75 1600w, https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&w=2400&q=72 2400w"
+             sizes="100vw" width="1600" height="1067" decoding="async" alt="Contemporary house glowing at dusk beneath a large tree">
+      </div>
+      <div class="hero__dots" role="group" aria-label="Choose hero image">
+        <button type="button" class="hero__dot is-active" data-hero-dot="0" aria-label="Show image 1 of 4" aria-current="true"></button>
+        <button type="button" class="hero__dot" data-hero-dot="1" aria-label="Show image 2 of 4"></button>
+        <button type="button" class="hero__dot" data-hero-dot="2" aria-label="Show image 3 of 4"></button>
+        <button type="button" class="hero__dot" data-hero-dot="3" aria-label="Show image 4 of 4"></button>
       </div>
       <div class="hero__veil" aria-hidden="true"></div>
 
@@ -145,8 +162,8 @@
           Beyond Spaces.<br><em>Towards Better Living.</em>
         </h2>
         <figure class="intro__figure reveal-image" data-reveal-image>
-          <img src="assets/images/intro-residence-1600.webp"
-               srcset="assets/images/intro-residence-800.webp 800w, assets/images/intro-residence-1600.webp 1600w"
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=max&w=1600&q=75"
+               srcset="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=max&w=1600&q=75 1600w"
                sizes="(min-width: 1024px) 58vw, 100vw" width="1600" height="1067" loading="lazy" decoding="async"
                alt="Modern home with a timber-clad volume, dark brick and a glazed upper storey set behind a landscaped forecourt">
           <figcaption>Design inspiration · Material &amp; massing</figcaption>
@@ -163,14 +180,14 @@
       <div class="container about__grid">
         <div class="about__media">
           <figure class="about__img about__img--main reveal-image" data-reveal-image>
-            <img src="assets/images/about-drawing-1400.webp"
-                 srcset="assets/images/about-drawing-800.webp 800w, assets/images/about-drawing-1400.webp 1400w"
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&crop=left&w=1400&h=1514&q=75"
+                 srcset="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&crop=left&w=800&h=865&q=75 800w, https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&crop=left&w=1400&h=1514&q=75 1400w"
                  sizes="(min-width: 1024px) 40vw, 90vw" width="800" height="865" loading="lazy" decoding="async"
                  alt="An architect drafting a plan by hand with a scale ruler on a timber desk">
           </figure>
           <figure class="about__img about__img--inset reveal-image" data-reveal-image>
-            <img src="assets/images/about-bedroom-800.webp"
-                 srcset="assets/images/about-bedroom-800.webp 800w, assets/images/about-bedroom-1600.webp 1600w"
+            <img src="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=max&w=800&q=75"
+                 srcset="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=max&w=1600&q=75 1600w"
                  sizes="(min-width: 1024px) 22vw, 50vw" width="800" height="534" loading="lazy" decoding="async"
                  alt="Calm bedroom opening onto a garden through full-height black-framed glazing">
           </figure>
@@ -208,19 +225,19 @@
         <div class="services__layout">
           <div class="services__stage" aria-hidden="true">
             <div class="services__frame">
-              <img class="is-active" data-stage="0" src="assets/images/svc-architecture-1600.webp" srcset="assets/images/svc-architecture-800.webp 800w, assets/images/svc-architecture-1600.webp 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
-              <img data-stage="1" src="assets/images/svc-interior-1600.webp" srcset="assets/images/svc-interior-800.webp 800w, assets/images/svc-interior-1600.webp 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
-              <img data-stage="2" src="assets/images/svc-planning-1600.webp" srcset="assets/images/svc-planning-800.webp 800w, assets/images/svc-planning-1600.webp 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
-              <img data-stage="3" src="assets/images/svc-elevation-1600.webp" srcset="assets/images/svc-elevation-800.webp 800w, assets/images/svc-elevation-1600.webp 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
-              <img data-stage="4" src="assets/images/svc-approval-1600.webp" srcset="assets/images/svc-approval-800.webp 800w, assets/images/svc-approval-1600.webp 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
-              <img data-stage="5" src="assets/images/svc-consult-1600.webp" srcset="assets/images/svc-consult-800.webp 800w, assets/images/svc-consult-1600.webp 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
+              <img class="is-active" data-stage="0" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&w=1600&q=75" srcset="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&w=1600&q=75 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
+              <img data-stage="1" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=max&w=1600&q=75" srcset="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=max&w=1600&q=75 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
+              <img data-stage="2" src="https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=max&w=1600&q=75" srcset="https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=max&w=1600&q=75 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
+              <img data-stage="3" src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=max&w=1600&q=75" srcset="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=max&w=1600&q=75 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
+              <img data-stage="4" src="https://images.unsplash.com/photo-1524813686514-a57563d77965?auto=format&fit=max&w=1600&q=75" srcset="https://images.unsplash.com/photo-1524813686514-a57563d77965?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1524813686514-a57563d77965?auto=format&fit=max&w=1600&q=75 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
+              <img data-stage="5" src="https://images.unsplash.com/photo-1600566753104-685f4f24cb4d?auto=format&fit=max&w=1600&q=75" srcset="https://images.unsplash.com/photo-1600566753104-685f4f24cb4d?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600566753104-685f4f24cb4d?auto=format&fit=max&w=1600&q=75 1600w" sizes="40vw" loading="lazy" decoding="async" alt="">
             </div>
             <p class="services__stage-caption"><span data-stage-num>01</span> / 06 <span class="services__stage-tag">Design inspiration</span></p>
           </div>
 
           <ol class="services__list">
             <li class="service is-active" data-service="0">
-              <figure class="service__img"><img src="assets/images/svc-architecture-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Contemporary house at dusk with warm interior light beneath a large tree"></figure>
+              <figure class="service__img"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Contemporary house at dusk with warm interior light beneath a large tree"></figure>
               <div class="service__body">
                 <span class="service__num">01</span>
                 <h3 class="service__title">Architectural Design</h3>
@@ -229,7 +246,7 @@
               </div>
             </li>
             <li class="service" data-service="1">
-              <figure class="service__img"><img src="assets/images/svc-interior-800.webp" width="800" height="544" loading="lazy" decoding="async" alt="Open living space with a timber feature wall, pale sofa and a view into the kitchen"></figure>
+              <figure class="service__img"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=max&w=800&q=75" width="800" height="544" loading="lazy" decoding="async" alt="Open living space with a timber feature wall, pale sofa and a view into the kitchen"></figure>
               <div class="service__body">
                 <span class="service__num">02</span>
                 <h3 class="service__title">Interior Design</h3>
@@ -238,7 +255,7 @@
               </div>
             </li>
             <li class="service" data-service="2">
-              <figure class="service__img"><img src="assets/images/svc-planning-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Hands drawing a floor plan with a scale ruler"></figure>
+              <figure class="service__img"><img src="https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=max&w=800&q=75" width="800" height="450" loading="lazy" decoding="async" alt="Hands drawing a floor plan with a scale ruler"></figure>
               <div class="service__body">
                 <span class="service__num">03</span>
                 <h3 class="service__title">Space Planning</h3>
@@ -247,7 +264,7 @@
               </div>
             </li>
             <li class="service" data-service="3">
-              <figure class="service__img"><img src="assets/images/svc-elevation-800.webp" width="800" height="671" loading="lazy" decoding="async" alt="Modern house facade combining white render, timber cladding and dark panels"></figure>
+              <figure class="service__img"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=max&w=800&q=75" width="800" height="671" loading="lazy" decoding="async" alt="Modern house facade combining white render, timber cladding and dark panels"></figure>
               <div class="service__body">
                 <span class="service__num">04</span>
                 <h3 class="service__title">3D Elevations</h3>
@@ -256,7 +273,7 @@
               </div>
             </li>
             <li class="service" data-service="4">
-              <figure class="service__img"><img src="assets/images/svc-approval-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Aerial view of residential plots and streets in a planned neighbourhood"></figure>
+              <figure class="service__img"><img src="https://images.unsplash.com/photo-1524813686514-a57563d77965?auto=format&fit=max&w=800&q=75" width="800" height="450" loading="lazy" decoding="async" alt="Aerial view of residential plots and streets in a planned neighbourhood"></figure>
               <div class="service__body">
                 <span class="service__num">05</span>
                 <h3 class="service__title">Approval Assistance</h3>
@@ -265,7 +282,7 @@
               </div>
             </li>
             <li class="service" data-service="5">
-              <figure class="service__img"><img src="assets/images/svc-consult-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Living room with a timber-panelled fireplace wall and soft natural light"></figure>
+              <figure class="service__img"><img src="https://images.unsplash.com/photo-1600566753104-685f4f24cb4d?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Living room with a timber-panelled fireplace wall and soft natural light"></figure>
               <div class="service__body">
                 <span class="service__num">06</span>
                 <h3 class="service__title">Design Consultation</h3>
@@ -275,6 +292,17 @@
             </li>
           </ol>
         </div>
+      </div>
+    </section>
+
+
+    <!-- Full-bleed image band -->
+    <section class="band" aria-label="Residential Architecture">
+      <img class="band__img" src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=max&w=1600&q=75" srcset="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=max&w=1600&q=75 1600w, https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=max&w=2400&q=72 2400w" sizes="100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Timber and black-clad home with a broad lawn under a mature tree">
+      <div class="band__inner container">
+        <p class="band__label">Residential Architecture</p>
+        <p class="band__title">Homes planned around light, landscape and family life.</p>
+        <a class="btn btn--light" href="#work">View the Showcase</a>
       </div>
     </section>
 
@@ -301,74 +329,74 @@
 
         <ul class="gallery" data-gallery>
           <li class="gallery__item g-tall" data-cat="architecture exterior">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-dark-facade-1600.webp">
-              <img src="assets/images/pf-dark-facade-800.webp" width="800" height="1200" loading="lazy" decoding="async" alt="Two-storey house with dark cladding, vertical timber screens and a warmly lit entrance">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=max&w=800&q=75" width="800" height="1200" loading="lazy" decoding="async" alt="Two-storey house with dark cladding, vertical timber screens and a warmly lit entrance">
               <span class="gallery__cap"><span class="gallery__tag">Architecture</span><span class="gallery__title">Screened Facade</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-wide" data-cat="exterior residential">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-dusk-house-1600.webp">
-              <img src="assets/images/pf-dusk-house-800.webp" srcset="assets/images/pf-dusk-house-800.webp 800w, assets/images/pf-dusk-house-1600.webp 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="800" height="534" loading="lazy" decoding="async" alt="Dark rectangular house at dusk with tall lit windows facing a lawn">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1600585153490-76fb20a32601?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1600585153490-76fb20a32601?auto=format&fit=max&w=800&q=75" srcset="https://images.unsplash.com/photo-1600585153490-76fb20a32601?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600585153490-76fb20a32601?auto=format&fit=max&w=1600&q=75 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="800" height="534" loading="lazy" decoding="async" alt="Dark rectangular house at dusk with tall lit windows facing a lawn">
               <span class="gallery__cap"><span class="gallery__tag">Exterior Design</span><span class="gallery__title">Evening Residence</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-std" data-cat="living interior">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-living-deck-1600.webp">
-              <img src="assets/images/pf-living-deck-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Living and dining space with stone and timber walls opening onto a covered deck">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Living and dining space with stone and timber walls opening onto a covered deck">
               <span class="gallery__cap"><span class="gallery__tag">Living Spaces</span><span class="gallery__title">Indoor–Outdoor Living</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-std" data-cat="residential architecture">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-garden-home-1600.webp">
-              <img src="assets/images/pf-garden-home-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Timber and black-clad home with a broad lawn shaded by a mature tree">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Timber and black-clad home with a broad lawn shaded by a mature tree">
               <span class="gallery__cap"><span class="gallery__tag">Residential Spaces</span><span class="gallery__title">Garden House</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-wide" data-cat="exterior residential">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-white-villa-1600.webp">
-              <img src="assets/images/pf-white-villa-800.webp" srcset="assets/images/pf-white-villa-800.webp 800w, assets/images/pf-white-villa-1600.webp 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="800" height="534" loading="lazy" decoding="async" alt="White contemporary villa with deep overhangs, stone detailing and a pool">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=max&w=800&q=75" srcset="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=max&w=1600&q=75 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="800" height="534" loading="lazy" decoding="async" alt="White contemporary villa with deep overhangs, stone detailing and a pool">
               <span class="gallery__cap"><span class="gallery__tag">Exterior Design</span><span class="gallery__title">White Villa</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-tall" data-cat="residential living">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-pool-court-1600.webp">
-              <img src="assets/images/pf-pool-court-800.webp" width="800" height="1200" loading="lazy" decoding="async" alt="Narrow pool court beside a timber-screened house with a perforated upper facade">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=max&w=800&q=75" width="800" height="1200" loading="lazy" decoding="async" alt="Narrow pool court beside a timber-screened house with a perforated upper facade">
               <span class="gallery__cap"><span class="gallery__tag">Residential Spaces</span><span class="gallery__title">Pool Court</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-std" data-cat="interior">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-bedroom-1600.webp">
-              <img src="assets/images/pf-bedroom-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Minimal bedroom in soft greys with a full-height window and accent chair">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Minimal bedroom in soft greys with a full-height window and accent chair">
               <span class="gallery__cap"><span class="gallery__tag">Interior Design</span><span class="gallery__title">Quiet Bedroom</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-std" data-cat="architecture residential">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-timber-house-1600.webp">
-              <img src="assets/images/pf-timber-house-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Rear of a modern house in black cladding and timber framed by a eucalyptus tree">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1600607688960-e095ff83135c?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1600607688960-e095ff83135c?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Rear of a modern house in black cladding and timber framed by a eucalyptus tree">
               <span class="gallery__cap"><span class="gallery__tag">Architecture</span><span class="gallery__title">Courtyard House</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-wide" data-cat="living interior">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-living-stone-1600.webp">
-              <img src="assets/images/pf-living-stone-800.webp" srcset="assets/images/pf-living-stone-800.webp 800w, assets/images/pf-living-stone-1600.webp 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="800" height="534" loading="lazy" decoding="async" alt="Sunlit open-plan living room with a stacked stone fireplace wall and timber floor">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=max&w=800&q=75" srcset="https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?auto=format&fit=max&w=1600&q=75 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="800" height="534" loading="lazy" decoding="async" alt="Sunlit open-plan living room with a stacked stone fireplace wall and timber floor">
               <span class="gallery__cap"><span class="gallery__tag">Living Spaces</span><span class="gallery__title">Stone &amp; Light</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-std" data-cat="architecture exterior">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-brick-pool-1600.webp">
-              <img src="assets/images/pf-brick-pool-800.webp" width="800" height="600" loading="lazy" decoding="async" alt="Cantilevered white and brick house above a lap pool and lawn">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=max&w=800&q=75" width="800" height="600" loading="lazy" decoding="async" alt="Cantilevered white and brick house above a lap pool and lawn">
               <span class="gallery__cap"><span class="gallery__tag">Architecture</span><span class="gallery__title">Brick &amp; Render</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-wide" data-cat="living residential">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-living-pool-1600.webp">
-              <img src="assets/images/pf-living-pool-800.webp" srcset="assets/images/pf-living-pool-800.webp 800w, assets/images/pf-living-pool-1600.webp 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="800" height="534" loading="lazy" decoding="async" alt="Lounge with large sliding doors opening onto a pool terrace">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=max&w=800&q=75" srcset="https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=max&w=1600&q=75 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="800" height="534" loading="lazy" decoding="async" alt="Lounge with large sliding doors opening onto a pool terrace">
               <span class="gallery__cap"><span class="gallery__tag">Living Spaces</span><span class="gallery__title">Poolside Lounge</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
           <li class="gallery__item g-std" data-cat="exterior architecture">
-            <button type="button" class="gallery__btn" data-full="assets/images/pf-rear-deck-1600.webp">
-              <img src="assets/images/pf-rear-deck-800.webp" width="800" height="663" loading="lazy" decoding="async" alt="White two-storey house with a recessed timber deck and glazed ground floor">
+            <button type="button" class="gallery__btn" data-full="https://images.unsplash.com/photo-1600047509782-20d39509f26d?auto=format&fit=max&w=1600&q=75">
+              <img src="https://images.unsplash.com/photo-1600047509782-20d39509f26d?auto=format&fit=max&w=800&q=75" width="800" height="663" loading="lazy" decoding="async" alt="White two-storey house with a recessed timber deck and glazed ground floor">
               <span class="gallery__cap"><span class="gallery__tag">Exterior Design</span><span class="gallery__title">Garden Elevation</span><span class="gallery__view">View project</span></span>
             </button>
           </li>
@@ -387,28 +415,28 @@
       <div class="interiors__rail-wrap">
         <ul class="interiors__rail" data-rail tabindex="0" aria-label="Interior inspiration, scroll horizontally">
           <li class="room room--tall">
-            <figure><img src="assets/images/int-double-height-800.webp" width="800" height="1200" loading="lazy" decoding="async" alt="Double-height living room with tall windows, warm lamplight and dark timber walls"><figcaption><span>Living</span>Double-height living with layered lighting</figcaption></figure>
+            <figure><img src="https://images.unsplash.com/photo-1564078516393-cf04bd966897?auto=format&fit=max&w=800&q=75" width="800" height="1200" loading="lazy" decoding="async" alt="Double-height living room with tall windows, warm lamplight and dark timber walls"><figcaption><span>Living</span>Double-height living with layered lighting</figcaption></figure>
           </li>
           <li class="room">
-            <figure><img src="assets/images/int-kitchen-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Bright kitchen with a white island, oak stools, oak joinery and pendant lights"><figcaption><span>Kitchen</span>Oak joinery &amp; a generous island</figcaption></figure>
+            <figure><img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Bright kitchen with a white island, oak stools, oak joinery and pendant lights"><figcaption><span>Kitchen</span>Oak joinery &amp; a generous island</figcaption></figure>
           </li>
           <li class="room">
-            <figure><img src="assets/images/int-vanity-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Bathroom with full-height marble walls, a floating timber vanity and garden view"><figcaption><span>Bath</span>Book-matched marble &amp; floating timber</figcaption></figure>
+            <figure><img src="https://images.unsplash.com/photo-1600607688066-890987f18a86?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Bathroom with full-height marble walls, a floating timber vanity and garden view"><figcaption><span>Bath</span>Book-matched marble &amp; floating timber</figcaption></figure>
           </li>
           <li class="room">
-            <figure><img src="assets/images/int-bedroom-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Bedroom with a low timber bed, natural stone wall and a glass partition"><figcaption><span>Bedroom</span>Natural stone &amp; a low timber bed</figcaption></figure>
+            <figure><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Bedroom with a low timber bed, natural stone wall and a glass partition"><figcaption><span>Bedroom</span>Natural stone &amp; a low timber bed</figcaption></figure>
           </li>
           <li class="room">
-            <figure><img src="assets/images/int-dining-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Dining area with a dark table beside an open-riser staircase and timber slats"><figcaption><span>Dining</span>Open-riser stair beside the table</figcaption></figure>
+            <figure><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Dining area with a dark table beside an open-riser staircase and timber slats"><figcaption><span>Dining</span>Open-riser stair beside the table</figcaption></figure>
           </li>
           <li class="room">
-            <figure><img src="assets/images/int-stair-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Floating timber staircase with a glass balustrade overlooking a pool"><figcaption><span>Staircase</span>Floating treads &amp; borrowed light</figcaption></figure>
+            <figure><img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Floating timber staircase with a glass balustrade overlooking a pool"><figcaption><span>Staircase</span>Floating treads &amp; borrowed light</figcaption></figure>
           </li>
           <li class="room">
-            <figure><img src="assets/images/int-marble-kitchen-800.webp" width="800" height="553" loading="lazy" decoding="async" alt="Kitchen with a marble splashback, integrated ovens and a sculptural black pendant"><figcaption><span>Detail</span>Marble splashback, integrated storage</figcaption></figure>
+            <figure><img src="https://images.unsplash.com/photo-1600566752229-250ed79470f8?auto=format&fit=max&w=800&q=75" width="800" height="553" loading="lazy" decoding="async" alt="Kitchen with a marble splashback, integrated ovens and a sculptural black pendant"><figcaption><span>Detail</span>Marble splashback, integrated storage</figcaption></figure>
           </li>
           <li class="room">
-            <figure><img src="assets/images/int-stone-bath-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="Grey stone bathroom with a freestanding bath, round mirror and timber vanity"><figcaption><span>Bath</span>Stone, a freestanding tub, soft light</figcaption></figure>
+            <figure><img src="https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=max&w=800&q=75" width="800" height="534" loading="lazy" decoding="async" alt="Grey stone bathroom with a freestanding bath, round mirror and timber vanity"><figcaption><span>Bath</span>Stone, a freestanding tub, soft light</figcaption></figure>
           </li>
         </ul>
         <div class="interiors__controls container">
@@ -451,8 +479,8 @@
           </ol>
         </div>
         <figure class="philosophy__figure reveal-image" data-reveal-image>
-          <img src="assets/images/philosophy-curves-800.webp"
-               srcset="assets/images/philosophy-curves-800.webp 800w, assets/images/philosophy-curves-1600.webp 1600w"
+          <img src="https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=max&w=800&q=75"
+               srcset="https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=max&w=1600&q=75 1600w"
                sizes="(min-width: 1024px) 38vw, 100vw" width="800" height="1200" loading="lazy" decoding="async"
                alt="Sweeping curved terracotta facades meeting against a clear sky">
           <figcaption>Form &amp; light — design inspiration</figcaption>
@@ -503,6 +531,17 @@
       </div>
     </section>
 
+
+    <!-- Full-bleed image band -->
+    <section class="band" aria-label="Interior Design">
+      <img class="band__img" src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=max&w=1600&q=75" srcset="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=max&w=1600&q=75 1600w, https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=max&w=2400&q=72 2400w" sizes="100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Bright kitchen with a white island, oak stools and pendant lights">
+      <div class="band__inner container">
+        <p class="band__label">Interior Design</p>
+        <p class="band__title">Interiors that feel calm, warm and entirely yours.</p>
+        <a class="btn btn--light" href="#enquiry">Start a Project</a>
+      </div>
+    </section>
+
     <!-- ============ I. WHY EVEN SIGHTS ============ -->
     <section class="why section section--tint" aria-labelledby="why-title">
       <div class="container why__grid">
@@ -522,8 +561,8 @@
         </div>
 
         <figure class="why__figure reveal-image" data-reveal-image>
-          <img src="assets/images/why-stair-800.webp"
-               srcset="assets/images/why-stair-800.webp 800w, assets/images/why-stair-1600.webp 1600w"
+          <img src="https://images.unsplash.com/photo-1600047508788-786f3865b4b9?auto=format&fit=max&w=800&q=75"
+               srcset="https://images.unsplash.com/photo-1600047508788-786f3865b4b9?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600047508788-786f3865b4b9?auto=format&fit=max&w=1600&q=75 1600w"
                sizes="(min-width: 1024px) 50vw, 100vw" width="800" height="534" loading="lazy" decoding="async"
                alt="Light-filled living room with an open timber staircase and brass pendant lights">
         </figure>
@@ -542,8 +581,8 @@
     <!-- ============ J. LOCATION & CONTACT ============ -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="contact__banner">
-        <img src="assets/images/cta-dusk-1600.webp"
-             srcset="assets/images/cta-dusk-800.webp 800w, assets/images/cta-dusk-1600.webp 1600w"
+        <img src="https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=max&w=1600&q=75"
+             srcset="https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=max&w=800&q=75 800w, https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=max&w=1600&q=75 1600w"
              sizes="100vw" width="1600" height="1067" loading="lazy" decoding="async"
              alt="Modern house at twilight with glowing timber-screened windows above a sloping lawn">
         <div class="contact__banner-inner container">
@@ -733,7 +772,7 @@
 
       <div class="footer__bottom">
         <p>© <span data-year>2026</span> Even Sights Architects. All rights reserved.</p>
-        <p>Photography: Unsplash contributors, used as design inspiration only. <a href="assets/images/CREDITS.md">Image credits</a></p>
+        <p>Photography: Unsplash contributors, used as design inspiration only. <a href="https://github.com/142003rupeshkaushik-glitch/evensitesarchitects/blob/main/assets/images/CREDITS.md">Image credits</a></p>
       </div>
     </div>
   </footer>
