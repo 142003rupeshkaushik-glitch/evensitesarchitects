@@ -1,42 +1,43 @@
-# Image credits & licensing
+# Image credits
 
-All photographs are from [Unsplash](https://unsplash.com) and used under the [Unsplash License](https://unsplash.com/license) (free for commercial use, attribution not required but appreciated).
+All photographs are served from the Unsplash CDN under the [Unsplash License](https://unsplash.com/license). They are design references, not completed projects by Even Sights Architects. Replace them with the studio's own project photography before launch.
 
-**These images are design inspiration only. They do not depict completed projects of Even Sights Architects.** Replace them with the studio's own project photography as it becomes available.
-
-| Local file | Unsplash source |
-|---|---|
-| `hero-villa-*.webp` | https://images.unsplash.com/photo-1613490493576-7fde63acd811 |
-| `intro-residence-*.webp` | https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3 |
-| `about-drawing-*.webp` | https://images.unsplash.com/photo-1503387762-592deb58ef4e |
-| `about-bedroom-*.webp` | https://images.unsplash.com/photo-1600573472591-ee6b68d14c68 |
-| `svc-architecture-*.webp` | https://images.unsplash.com/photo-1600585154340-be6161a56a0c |
-| `svc-interior-*.webp` | https://images.unsplash.com/photo-1600607687939-ce8a6c25118c |
-| `svc-planning-*.webp` | https://images.unsplash.com/photo-1503387837-b154d5074bd2 |
-| `svc-elevation-*.webp` | https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde |
-| `svc-approval-*.webp` | https://images.unsplash.com/photo-1524813686514-a57563d77965 |
-| `svc-consult-*.webp` | https://images.unsplash.com/photo-1600566753104-685f4f24cb4d |
-| `pf-dark-facade-*.webp` | https://images.unsplash.com/photo-1600585154526-990dced4db0d |
-| `pf-timber-house-*.webp` | https://images.unsplash.com/photo-1600607688960-e095ff83135c |
-| `pf-brick-pool-*.webp` | https://images.unsplash.com/photo-1580587771525-78b9dba3b914 |
-| `pf-dusk-house-*.webp` | https://images.unsplash.com/photo-1600585153490-76fb20a32601 |
-| `pf-white-villa-*.webp` | https://images.unsplash.com/photo-1613977257363-707ba9348227 |
-| `pf-rear-deck-*.webp` | https://images.unsplash.com/photo-1600047509782-20d39509f26d |
-| `pf-living-deck-*.webp` | https://images.unsplash.com/photo-1604014237800-1c9102c219da |
-| `pf-bedroom-*.webp` | https://images.unsplash.com/photo-1600607687644-c7171b42498f |
-| `pf-garden-home-*.webp` | https://images.unsplash.com/photo-1600607688969-a5bfcd646154 |
-| `pf-pool-court-*.webp` | https://images.unsplash.com/photo-1600573472592-401b489a3cdc |
-| `pf-living-pool-*.webp` | https://images.unsplash.com/photo-1600566753151-384129cf4e3e |
-| `pf-living-stone-*.webp` | https://images.unsplash.com/photo-1600585154084-4e5fe7c39198 |
-| `int-kitchen-*.webp` | https://images.unsplash.com/photo-1600585152220-90363fe7e115 |
-| `int-marble-kitchen-*.webp` | https://images.unsplash.com/photo-1600566752229-250ed79470f8 |
-| `int-vanity-*.webp` | https://images.unsplash.com/photo-1600607688066-890987f18a86 |
-| `int-stone-bath-*.webp` | https://images.unsplash.com/photo-1604709177225-055f99402ea3 |
-| `int-stair-*.webp` | https://images.unsplash.com/photo-1600573472550-8090b5e0745e |
-| `int-bedroom-*.webp` | https://images.unsplash.com/photo-1578683010236-d716f9a3f461 |
-| `int-double-height-*.webp` | https://images.unsplash.com/photo-1564078516393-cf04bd966897 |
-| `int-dining-*.webp` | https://images.unsplash.com/photo-1600607687920-4e2a09cf159d |
-| `philosophy-curves-*.webp` | https://images.unsplash.com/photo-1486718448742-163732cd1544 |
-| `why-stair-*.webp` | https://images.unsplash.com/photo-1600047508788-786f3865b4b9 |
-| `cta-dusk-*.webp` | https://images.unsplash.com/photo-1600585154363-67eb9e2e2099 |
-| `og-image.jpg` | https://images.unsplash.com/photo-1613490493576-7fde63acd811 |
+- `photo-1503387762-592deb58ef4e`: https://images.unsplash.com/photo-1503387762-592deb58ef4e
+- `photo-1503387837-b154d5074bd2`: https://images.unsplash.com/photo-1503387837-b154d5074bd2
+- `photo-1524813686514-a57563d77965`: https://images.unsplash.com/photo-1524813686514-a57563d77965
+- `photo-1564013799919-ab600027ffc6`: https://images.unsplash.com/photo-1564013799919-ab600027ffc6
+- `photo-1564078516393-cf04bd966897`: https://images.unsplash.com/photo-1564078516393-cf04bd966897
+- `photo-1578683010236-d716f9a3f461`: https://images.unsplash.com/photo-1578683010236-d716f9a3f461
+- `photo-1580587771525-78b9dba3b914`: https://images.unsplash.com/photo-1580587771525-78b9dba3b914
+- `photo-1582268611958-7fde63acd811`: https://images.unsplash.com/photo-1582268611958-7fde63acd811
+- `photo-1582268611958-ebfd161ef9cf`: https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf
+- `photo-1591474200742-8e512e6f98f8`: https://images.unsplash.com/photo-1591474200742-8e512e6f98f8
+- `photo-1600047509358-9dc75507daeb`: https://images.unsplash.com/photo-1600047509358-9dc75507daeb
+- `photo-1600047509782-20d39509f26d`: https://images.unsplash.com/photo-1600047509782-20d39509f26d
+- `photo-1600566752229-250ed79470f8`: https://images.unsplash.com/photo-1600566752229-250ed79470f8
+- `photo-1600566753086-00f18fb6b3ea`: https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea
+- `photo-1600566753376-12c8ab7fb75b`: https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b
+- `photo-1600573472550-8090b5e0745e`: https://images.unsplash.com/photo-1600573472550-8090b5e0745e
+- `photo-1600573472592-401b489a3cdc`: https://images.unsplash.com/photo-1600573472592-401b489a3cdc
+- `photo-1600585152220-90363fe7e115`: https://images.unsplash.com/photo-1600585152220-90363fe7e115
+- `photo-1600585152915-d208bec867a1`: https://images.unsplash.com/photo-1600585152915-d208bec867a1
+- `photo-1600585153490-76fb20a32601`: https://images.unsplash.com/photo-1600585153490-76fb20a32601
+- `photo-1600585154084-4e5fe7c39198`: https://images.unsplash.com/photo-1600585154084-4e5fe7c39198
+- `photo-1600585154526-990dced4db0d`: https://images.unsplash.com/photo-1600585154526-990dced4db0d
+- `photo-1600596542815-ffad4c1539a9`: https://images.unsplash.com/photo-1600596542815-ffad4c1539a9
+- `photo-1600607687644-c7171b42498f`: https://images.unsplash.com/photo-1600607687644-c7171b42498f
+- `photo-1600607688066-890987f18a86`: https://images.unsplash.com/photo-1600607688066-890987f18a86
+- `photo-1600607688960-e095ff83135c`: https://images.unsplash.com/photo-1600607688960-e095ff83135c
+- `photo-1600607688969-a5bfcd646154`: https://images.unsplash.com/photo-1600607688969-a5bfcd646154
+- `photo-1602872030219-ad2b9a54315c`: https://images.unsplash.com/photo-1602872030219-ad2b9a54315c
+- `photo-1604014237800-1c9102c219da`: https://images.unsplash.com/photo-1604014237800-1c9102c219da
+- `photo-1604014238170-4def1e4e6fcf`: https://images.unsplash.com/photo-1604014238170-4def1e4e6fcf
+- `photo-1604014238312-ccb88904fa7c`: https://images.unsplash.com/photo-1604014238312-ccb88904fa7c
+- `photo-1604709177225-055f99402ea3`: https://images.unsplash.com/photo-1604709177225-055f99402ea3
+- `photo-1609766857041-ed402ea8069a`: https://images.unsplash.com/photo-1609766857041-ed402ea8069a
+- `photo-1610641818989-c2051b5e2cfd`: https://images.unsplash.com/photo-1610641818989-c2051b5e2cfd
+- `photo-1611892440504-42a792e24d32`: https://images.unsplash.com/photo-1611892440504-42a792e24d32
+- `photo-1613545325278-f24b0cae1224`: https://images.unsplash.com/photo-1613545325278-f24b0cae1224
+- `photo-1613553507747-5f8d62ad5904`: https://images.unsplash.com/photo-1613553507747-5f8d62ad5904
+- `photo-1621293954908-907159247fc8`: https://images.unsplash.com/photo-1621293954908-907159247fc8
+- `photo-1628744448840-55bdb2497bd4`: https://images.unsplash.com/photo-1628744448840-55bdb2497bd4

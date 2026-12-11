@@ -149,11 +149,11 @@
   /* ---------- Services: live image stage ---------- */
   var services = $$('[data-service]');
   var stageImgs = $$('[data-stage]');
-  var stageNum = $('[data-stage-num]');
-  function activateService(i) {
+  var lockUntil = 0;
+  function activateService(i, force) {
+    if (!force && Date.now() < lockUntil) return;
     services.forEach(function (s, n) { s.classList.toggle('is-active', n === i); });
     stageImgs.forEach(function (img, n) { img.classList.toggle('is-active', n === i); });
-    if (stageNum) stageNum.textContent = ('0' + (i + 1)).slice(-2);
   }
   services.forEach(function (s, i) {
     s.addEventListener('mouseenter', function () { activateService(i); });
@@ -171,7 +171,8 @@
     a.addEventListener('click', function (e) {
       e.preventDefault();
       var i = parseInt(a.getAttribute('data-service-link'), 10);
-      activateService(i);
+      activateService(i, true);
+      lockUntil = Date.now() + 1500;
       var target = services[i];
       if (target) {
         setTimeout(function () {
@@ -433,7 +434,7 @@
         setStatus(
           (win === null
             ? 'Your enquiry is ready to send on WhatsApp. '
-            : 'We’ve opened WhatsApp with your enquiry pre-filled — please press <strong>send</strong> in WhatsApp to deliver it. ') +
+            : 'We’ve opened WhatsApp with your enquiry pre-filled. Please press <strong>send</strong> in WhatsApp to deliver it. ') +
           '<a href="' + escapeHtml(waUrl) + '" target="_blank" rel="noopener">Open WhatsApp</a> or call <a href="tel:+917056383759">' + CONFIG.PHONE_DISPLAY + '</a>.'
         );
         return;
@@ -447,7 +448,7 @@
       }).then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         form.reset();
-        setStatus('Thank you, ' + escapeHtml(data.name.split(' ')[0]) + '. Your enquiry has been received — we’ll be in touch soon.');
+        setStatus('Thank you, ' + escapeHtml(data.name.split(' ')[0]) + '. Your enquiry has been received. We’ll be in touch soon.');
       }).catch(function () {
         setStatus('Sorry, your enquiry could not be sent just now. Please try again, <a href="' + escapeHtml(waUrl) + '" target="_blank" rel="noopener">send it on WhatsApp</a>, or call <a href="tel:+917056383759">' + CONFIG.PHONE_DISPLAY + '</a>.', true);
       }).then(function () { setBusy(false); });
